@@ -24,10 +24,42 @@ body {
   color: var(--text-main);
   font-family: "Space Grotesk", "Segoe UI", sans-serif;
   background:
-    radial-gradient(circle at 15% 15%, #1f556f 0%, transparent 38%),
-    radial-gradient(circle at 80% 25%, #122f45 0%, transparent 40%),
-    linear-gradient(160deg, var(--bg-deep) 0%, var(--bg-mid) 55%, var(--bg-soft) 100%);
+    radial-gradient(1300px 500px at 50% -8%, rgba(255, 198, 95, 0.16), transparent 62%),
+    radial-gradient(900px 340px at 15% 18%, rgba(104, 213, 236, 0.15), transparent 66%),
+    radial-gradient(850px 320px at 86% 16%, rgba(79, 153, 255, 0.14), transparent 66%),
+    linear-gradient(180deg, #08141f 0%, #0d2636 42%, #11354a 70%, #175068 100%);
   overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -4;
+  background:
+    linear-gradient(to top, rgba(4, 11, 18, 0.75) 0 22%, transparent 45%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.04) 0 1px,
+      transparent 1px 48px
+    );
+  mask-image: linear-gradient(to top, rgba(0, 0, 0, 1) 28%, rgba(0, 0, 0, 0) 62%);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -3;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.045) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 70% 45%, rgba(255, 255, 255, 0.04) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 40% 70%, rgba(255, 255, 255, 0.03) 0 1px, transparent 1.5px);
+  background-size: 160px 160px, 210px 210px, 190px 190px;
+  opacity: 0.45;
 }
 
 .progress-clean {
@@ -52,36 +84,37 @@ body {
   position: fixed;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 36px 36px;
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 52px 52px;
   pointer-events: none;
   z-index: -2;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0));
 }
 
 .bg-orb {
   position: fixed;
   border-radius: 50%;
-  filter: blur(50px);
+  filter: blur(70px);
   z-index: -3;
-  opacity: 0.45;
+  opacity: 0.34;
 }
 
 .orb-1 {
-  width: 340px;
-  height: 340px;
-  left: -80px;
-  top: 12vh;
-  background: #39d1b4;
+  width: 420px;
+  height: 420px;
+  left: -140px;
+  top: 8vh;
+  background: #52c9f2;
   animation: drift 15s ease-in-out infinite alternate;
 }
 
 .orb-2 {
-  width: 420px;
-  height: 420px;
-  right: -120px;
-  top: 52vh;
-  background: #ffba49;
+  width: 500px;
+  height: 500px;
+  right: -180px;
+  top: 58vh;
+  background: #ffc56b;
   animation: drift 18s ease-in-out infinite alternate-reverse;
 }
 
