@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SKY CLEANER | Editora Aurora Arcade</title>
+  <meta name="description" content="Sky Cleaner: jogo estilo Flappy Bird desenvolvido em Unity, onde o cenario fica mais limpo a medida que voce avanca." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-clean" aria-hidden="true">
+    <div class="progress-clean-bar" id="cleanBar"></div>
+  </div>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="publisher">AURORA ARCADE PUBLISHING</div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#mecanicas">Como jogar</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#midia">Midia</a>
+      <a href="#download">Acesso</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="home">
+      <p class="tag">Novo lancamento Unity</p>
+      <p class="live-badge" id="cleanStatus">Nivel de limpeza: 0%</p>
+      <h1 class="logo" aria-label="Logo do jogo Sky Cleaner">SKY CLEANER</h1>
+      <p class="pitch">
+        Um desafio arcade no estilo Flappy Bird em que cada obstaculo superado ajuda a purificar o ceu.
+        Quanto mais longe voce voa, mais o mundo deixa a poluicao para tras.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download">Jogar agora</a>
+        <a class="btn btn-ghost" href="#midia">Ver capturas</a>
+      </div>
+      <div class="hero-stats">
+        <article>
+          <h3>Genero</h3>
+          <p>Arcade / Endless Runner</p>
+        </article>
+        <article>
+          <h3>Engine</h3>
+          <p>Unity</p>
+        </article>
+        <article>
+          <h3>Controles</h3>
+          <p>Mouse, Setas ou Space</p>
+        </article>
+      </div>
+      <div class="control-demo" aria-label="Demonstracao de controles">
+        <h3>Teste rapido de controles</h3>
+        <p>Clique no botao ou use teclado para ver a resposta visual.</p>
+        <div class="control-chips">
+          <button class="chip" id="chipMouse" type="button">Mouse Click</button>
+          <button class="chip" id="chipSpace" type="button">Space</button>
+          <button class="chip" id="chipArrow" type="button">Seta para cima</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="sobre">
+      <h2>Sobre o jogo</h2>
+      <p>
+        <strong>Sky Cleaner</strong> e um jogo de habilidade inspirado na jogabilidade rapida de Flappy Bird.
+        O jogador comanda um drone-alado que precisa atravessar corredores aereos cheios de estruturas
+        perigosas. O diferencial esta no cenario dinamico: no inicio, a cidade aparece carregada de
+        fumaca e residuos; conforme os pontos aumentam, a atmosfera fica mais clara, viva e limpa.
+      </p>
+      <div class="info-grid">
+        <div><span>Descricao:</span> aventura arcade de reflexo com progressao visual</div>
+        <div><span>Genero:</span> arcade casual 2D</div>
+        <div><span>Tematica:</span> sustentabilidade, superacao e renovacao ambiental</div>
+        <div><span>Plataformas:</span> PC (Windows) e Web</div>
+        <div><span>Publico-alvo:</span> adolescentes e adultos (12+), jogadores casuais e competitivos</div>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="mecanicas">
+      <h2>Mecanicas / Como jogar</h2>
+      <div class="mechanics-layout">
+        <article>
+          <h3>Objetivo principal</h3>
+          <p>
+            Voe o mais longe possivel sem encostar nos obstaculos. Cada passagem concluida aumenta seu
+            placar e reduz os elementos de poluicao do cenario.
+          </p>
+        </article>
+        <article>
+          <h3>Comandos</h3>
+          <ul>
+            <li>Clique do mouse: impulso para cima</li>
+            <li>Barra de espaco: impulso para cima</li>
+            <li>Seta direcional para cima: impulso para cima</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Loop de jogo</h3>
+          <ol>
+            <li>Ganhe altitude com toques ritmados</li>
+            <li>Desvie de canos e estruturas movendo o tempo dos impulsos</li>
+            <li>Avance de fase visual: ceu poluido -&gt; ceu limpo</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="equipe">
+      <h2>Equipe de desenvolvimento</h2>
+      <div class="team-grid">
+        <article>
+          <h3>Luiz Otavio</h3>
+          <p>Desenvolvedor</p>
+        </article>
+        <article>
+          <h3>Izaque</h3>
+          <p>Designer e Diagramador</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="midia">
+      <h2>Midia</h2>
+      <p class="media-sub">Capturas de tela conceituais e trailer de divulgacao.</p>
+      <div class="shots">
+        <figure class="shot shot-1">
+          <figcaption>Inicio: atmosfera carregada e desafio intenso</figcaption>
+        </figure>
+        <figure class="shot shot-2">
+          <figcaption>Meio da partida: transicao gradual de limpeza</figcaption>
+        </figure>
+        <figure class="shot shot-3">
+          <figcaption>Progresso alto: ceu claro, cidade revitalizada</figcaption>
+        </figure>
+      </div>
+      <a class="btn btn-primary media-link" href="https://www.youtube.com/results?search_query=flappy+bird+unity+gameplay" target="_blank" rel="noopener noreferrer">
+        Assistir videos relacionados
+      </a>
+    </section>
+
+    <section class="panel reveal" id="download">
+      <h2>Download / Acesso ao jogo</h2>
+      <p>
+        Escolha sua plataforma e comece agora sua corrida para limpar os ceus.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://seu-jogo.itch.io/sky-cleaner" target="_blank" rel="noopener noreferrer">Baixar para Windows</a>
+        <a class="btn btn-ghost" href="https://seu-jogo.itch.io/sky-cleaner-web" target="_blank" rel="noopener noreferrer">Jogar no navegador</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sky Cleaner © 2026 Aurora Arcade Publishing. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
